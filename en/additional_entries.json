@@ -5,7 +5,7 @@
   "target_language_label": "English",
   "matching_mode": "strict_schema_a_namespace_guid_source_hash_records_plus_cooked_coverage",
   "model": "gemini-3.1-flash-lite",
-  "generated_at_utc": "2026-07-11T11:38:29.295171+00:00",
+  "generated_at_utc": "2026-07-11T11:42:15.191606+00:00",
   "entries": [
     {
       "namespace": "/Game/Data/DataTables/Appearance/AppearanceClothing/DT_Appearance_Clothing_Hair",
