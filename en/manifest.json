@@ -1,62 +1,50 @@
 {
   "format_version": 1,
-  "generated_at_utc": "2026-11-07T03:15:53.370712+00:00",
+  "generated_at_utc": "2026-11-24T13:06:49.158990+00:00",
   "source_language": "zh",
   "target_language": "en",
-  "model": "gemini-3.1-flash-lite",
-  "record_count": 335765,
-  "scope": "november_7_locres_and_cooked_source_delta",
-  "scope_note": "Audited new and changed source identities from resource version 1.1.6.179; unrelated translations and policies preserved.",
+  "model": "gemini-3.5-flash-lite",
+  "record_count": 335796,
+  "scope": "november_24_locres_and_cooked_source_delta",
+  "scope_note": "Audited new and changed source identities from resource version 1.1.6.189; unrelated translations and policies preserved.",
   "additional_entries_validation": {
     "valid": true,
-    "entry_count": 335765,
-    "usable_count": 335765,
+    "entry_count": 335796,
+    "usable_count": 335796,
     "skipped_count": 0,
     "errors": []
   },
   "github_publication": {
-    "base_commit": "2a4e9e26dd5d6c63b74b319d00dd8376b2f1f7ee",
-    "public_new_identity_count": 3,
+    "base_commit": "90a493ddf2ba8d8f47dafc303aa61b221ce0e921",
+    "public_new_identity_count": 31,
     "public_updated_identity_count": 0,
-    "public_removed_identity_count": 1,
+    "public_removed_identity_count": 0,
     "public_already_current_identity_count": 0,
-    "public_release_entry_count": 335765
+    "public_release_entry_count": 335796
   },
   "new_changed_generation": {
-    "locres_identities": 1,
-    "cooked_identities": 2,
-    "audited_unique_identities": 3,
+    "locres_identities": 20,
+    "cooked_identities": 11,
+    "audited_unique_identities": 31,
     "pending_identities": 0,
     "integrity_errors": 0,
-    "superseded_locres_review": [
-      {
-        "identity": [
-          "/Game/Data/DataTables/Map/DT_MapActivityInfos",
-          "40CBB4B24F98DA2AC5325FBA5FF9DDAA",
-          12167970
-        ],
-        "source_text": "铭记墨子老师英姿的巨像，记录着过往，守望着未来",
-        "still_present_in_current_cooked_sources": false,
-        "present_in_public_feed": true
-      }
-    ]
+    "superseded_locres_review": []
   },
   "game_source_validation": {
     "client": "KingLauncher",
-    "resource_version": "1.1.6.179",
-    "source_locres_sha256": "e7f5d8f521822cb17c0a7300f9ae9d457167b68da0c8b4e147dbdc08eaef616d",
-    "source_locres_bytes": 65586079,
-    "source_locres_records": 509016,
+    "resource_version": "1.1.6.189",
+    "source_locres_sha256": "9e30a2354a6db2aa320e11f486ef304c31148092c9f411594fa11cb00331c793",
+    "source_locres_bytes": 65587799,
+    "source_locres_records": 509036,
     "unstructured_namespaces": 0,
     "cooked_source_fact_audit": {
       "localtext": {
         "packages": 168,
         "scanned_assets": 124,
-        "source_occurrences": 23939,
-        "source_facts": 23939,
-        "unchanged_source_facts": 23925,
-        "new_source_facts": 14,
-        "public_covered": 12,
+        "source_occurrences": 23938,
+        "source_facts": 23938,
+        "unchanged_source_facts": 23936,
+        "new_source_facts": 2,
         "new_translatable_identities": 2,
         "unique_sources": 2,
         "expected_packages": 168,
@@ -64,16 +52,15 @@
       },
       "ftext": {
         "packages": 168,
-        "scanned_assets": 301830,
-        "source_occurrences": 607953,
-        "source_facts": 553750,
-        "unchanged_source_facts": 552664,
-        "new_source_facts": 1086,
-        "public_covered": 992,
-        "official_covered": 91,
-        "locres_delta_covered": 1,
-        "new_translatable_identities": 2,
-        "unique_sources": 2,
+        "scanned_assets": 301834,
+        "source_occurrences": 607981,
+        "source_facts": 553776,
+        "unchanged_source_facts": 553740,
+        "new_source_facts": 36,
+        "locres_delta_covered": 18,
+        "public_covered": 7,
+        "new_translatable_identities": 11,
+        "unique_sources": 11,
         "expected_packages": 168,
         "pending_packages": 0
       }
