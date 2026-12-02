@@ -1,0 +1,30 @@
+{
+  "format_version": 1,
+  "client_variant": "retail-season2",
+  "target_language": "en",
+  "source_commit": "6f3144dcbf68e3a17b7782097db59d40cda4b965",
+  "files": {
+    "localization": {
+      "file": "additional_entries.json",
+      "entries": 96282,
+      "bytes": 29252968,
+      "sha256": "5a71b0c2da0b78fae5f1d68cb144de20d555e6221c0f9b5e33e8643446a14432",
+      "git_blob_sha": "fe4151b2fcb1d8748356fdcc62aaaa08b90a1884",
+      "source_client_variant": "season2-test"
+    },
+    "cooked": {
+      "file": "cooked_asset_entries.json.gz",
+      "entries": 51686,
+      "bytes": 5491489,
+      "sha256": "044e463fb556d74c867a6c694f2ad5d90f8f9675abb37e1e4623f53dbb8ab5d7",
+      "git_blob_sha": "623d7422d84f3e559602de86dad20e377dfa5fcc",
+      "source_client_variant": "season2-test"
+    }
+  },
+  "shared_localization_feed": "en/additional_entries.json",
+  "release_catalogue": "retail-season2/en/releases.json",
+  "status": "translations-ready-awaiting-official-client-validation",
+  "official_client_validated": false,
+  "gameplay_verified": false,
+  "notes": "Exact source identities are retained. Translation availability does not establish package compatibility."
+}
