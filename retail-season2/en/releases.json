@@ -1,5 +1,39 @@
 {
   "format_version": 1,
   "client_variant": "retail-season2",
-  "releases": []
+  "releases": [
+    {
+      "client_variant": "retail-season2",
+      "status": "validated",
+      "version": {
+        "Iteration": "26",
+        "Build": "1.2.6.6-14167201",
+        "PipelineName": "Release_S2_PC_Hetu_Shipping_Launcher",
+        "BuildTime": "20261125230323",
+        "Major": 1,
+        "Minor": 2,
+        "Revision": 6,
+        "Patch": 6,
+        "ChangeList": 14167201,
+        "DSChangeList": 14167201,
+        "AppChangeList": 14167201,
+        "VersionNumber": "1.2.6.6",
+        "ResVersionNumber": "1.2.6.16",
+        "CSVersion": "1.2.10.1",
+        "P4Stream": "//NGR_Project/Release/Release_S2",
+        "BattleCheckVersion": 0
+      },
+      "validation": "native-readback-and-offline-apply-reapply-restore",
+      "gameplay_verified": false,
+      "required_patcher_sha256": "7f6ce4a6d643ff00b153ec6ec3f797866f7d1d8149bf7c5bf174407df89e9f4e",
+      "recipe": {
+        "path": "retail-season2/en/releases/1.2.6.16-20261203/recipe.json.gz",
+        "sha256": "a281c016842f7a2bb54ce2034d50b0f0dd1f55600a5a1379288c39541140d8f1"
+      },
+      "metadata": {
+        "path": "retail-season2/en/releases/1.2.6.16-20261203/metadata.json.gz",
+        "sha256": "758a42ef53d8e854f49b6dc54a093323fac518f47e0578e583be4c6ca1762fa1"
+      }
+    }
+  ]
 }

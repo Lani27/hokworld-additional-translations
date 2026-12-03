@@ -2,29 +2,29 @@
   "format_version": 1,
   "client_variant": "retail-season2",
   "target_language": "en",
-  "source_commit": "6f3144dcbf68e3a17b7782097db59d40cda4b965",
+  "source_commit": "897858742880a76136935e53880cd9838bb3a970",
   "files": {
     "localization": {
       "file": "additional_entries.json",
-      "entries": 96282,
-      "bytes": 29252968,
-      "sha256": "5a71b0c2da0b78fae5f1d68cb144de20d555e6221c0f9b5e33e8643446a14432",
-      "git_blob_sha": "fe4151b2fcb1d8748356fdcc62aaaa08b90a1884",
-      "source_client_variant": "season2-test"
+      "entries": 100218,
+      "bytes": 30930903,
+      "sha256": "06f137130eacb1ec49ebd2ea23e791498878b9aaa2042a729699f0c49d288be7",
+      "git_blob_sha": "23cbd36caba24708c14e18e4eb5f3892cb33c4d4"
     },
     "cooked": {
       "file": "cooked_asset_entries.json.gz",
-      "entries": 51686,
-      "bytes": 5491489,
-      "sha256": "044e463fb556d74c867a6c694f2ad5d90f8f9675abb37e1e4623f53dbb8ab5d7",
-      "git_blob_sha": "623d7422d84f3e559602de86dad20e377dfa5fcc",
-      "source_client_variant": "season2-test"
+      "entries": 66230,
+      "bytes": 7324334,
+      "sha256": "1ca9f9ddc2d6dae922870fac2a05b23acaa27b404f078131e7ebf8589300251f",
+      "git_blob_sha": "ff053def531e2c14329910dd58f5e73eda4a0e51"
     }
   },
   "shared_localization_feed": "en/additional_entries.json",
   "release_catalogue": "retail-season2/en/releases.json",
-  "status": "translations-ready-awaiting-official-client-validation",
-  "official_client_validated": false,
+  "status": "validated-official-client-offline",
+  "official_client_validated": true,
   "gameplay_verified": false,
-  "notes": "Exact source identities are retained. Translation availability does not establish package compatibility."
+  "notes": "Retail SDK and copied packages verified. Runtime references, unsupported formats, server text and gameplay remain unverified.",
+  "resource_version": "1.2.6.16",
+  "release_id": "1.2.6.16-20261203"
 }
