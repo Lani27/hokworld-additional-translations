@@ -1,0 +1,130 @@
+{
+  "version": {
+    "Iteration": "26",
+    "Build": "1.2.6.6-14167201",
+    "PipelineName": "Release_S2_PC_Hetu_Shipping_Launcher",
+    "BuildTime": "20261125230323",
+    "Major": 1,
+    "Minor": 2,
+    "Revision": 6,
+    "Patch": 6,
+    "ChangeList": 14167201,
+    "DSChangeList": 14167201,
+    "AppChangeList": 14167201,
+    "VersionNumber": "1.2.6.6",
+    "ResVersionNumber": "1.2.6.16",
+    "CSVersion": "1.2.10.1",
+    "P4Stream": "//NGR_Project/Release/Release_S2",
+    "BattleCheckVersion": 0
+  },
+  "recipe_sha256": "a281c016842f7a2bb54ce2034d50b0f0dd1f55600a5a1379288c39541140d8f1",
+  "metadata_sha256": "758a42ef53d8e854f49b6dc54a093323fac518f47e0578e583be4c6ca1762fa1",
+  "required_patcher_sha256": "7f6ce4a6d643ff00b153ec6ec3f797866f7d1d8149bf7c5bf174407df89e9f4e",
+  "localization": {
+    "initial": {
+      "namespaces": 47024,
+      "records": 576654,
+      "source_cjk": 566447,
+      "translated": 558205,
+      "remaining_cjk": 8242,
+      "unsafe_candidates_skipped": 2359
+    },
+    "final": {
+      "namespaces": 47024,
+      "records": 576654,
+      "source_cjk": 566447,
+      "translated": 565451,
+      "remaining_cjk": 996,
+      "unsafe_candidates_skipped": 2359
+    },
+    "translation": {
+      "resolved_occurrences": 3936,
+      "resolved_rows": 7246,
+      "unresolved_rows": 2,
+      "routes": {
+        "unambiguous_translation_memory": 1724,
+        "exact_catalogue": 33,
+        "gemini": 5489
+      },
+      "successful_api_batches_this_run": 13,
+      "published": false
+    },
+    "excluded_placeholders": 994,
+    "remaining_eligible_rows": 2,
+    "native_sha256": "29cc88d6182f7dc232441364c8b7ed8d6ab7e02a60520349fdf669c2113bf90d",
+    "english_sha256": "9be5abb12d34fcfb987a9e320b670171626d0e126db08c3bee47f622ff2ef741",
+    "live_writes": false,
+    "unsupported_runtime_reference_rows": 2,
+    "remaining_translatable_rows": 0
+  },
+  "cooked": {
+    "resolved_occurrences": 15662,
+    "resolved_rows": 15644,
+    "unresolved_rows": 51,
+    "routes": {
+      "exact_catalogue": 4589,
+      "unambiguous_translation_memory": 10782,
+      "gemini": 273
+    },
+    "successful_api_batches_this_run": 0,
+    "published": false,
+    "remaining_translatable_rows": 0,
+    "unsupported_runtime_reference_rows": 51,
+    "formatting_and_numeric_validation_passed": true,
+    "manual_reviewed_sources": 15,
+    "complete_game_coverage": false,
+    "audit_limitations": {
+      "ambiguous_chunks": 487,
+      "chinese_fields": 408035,
+      "exact_english_available": 373045,
+      "fstring_semantic_review_untranslated": 18304,
+      "growing_exports": 38910,
+      "invariant_ftext_untranslated": 678,
+      "parsed": 3401,
+      "parsed_text_fields": 795583,
+      "rebuild_passed": 43721,
+      "schema_unsupported": 440,
+      "structured_ftext_untranslated": 16008,
+      "trial_translated_fields": 373045,
+      "unsupported_text_fields": 0,
+      "missing_export": 436
+    },
+    "successful_api_batches_translation_run": 85,
+    "validated_new_source_cache_entries": 8170
+  },
+  "native_readback": {
+    "files_verified": 91774,
+    "mismatches": 0,
+    "seconds": 30.76941430000079,
+    "mount_lifetime": "worker_process",
+    "performed_during": "release_compilation"
+  },
+  "cold_apply_reapply_restore_passed": true,
+  "original_database_hashes_restored": true,
+  "native_membership": {
+    "assets_considered": 46443,
+    "assets_supported": 46231,
+    "excluded_assets": 212,
+    "translations_retained_in_publication": true
+  },
+  "gameplay_verified": false,
+  "live_writes": false,
+  "translation_delta": {
+    "localization": {
+      "previous_entries": 96282,
+      "added": 3936,
+      "updated": 0,
+      "removed": 0,
+      "entries": 100218,
+      "current_run_identities": 3936
+    },
+    "cooked": {
+      "previous_entries": 51686,
+      "added": 14544,
+      "updated": 1,
+      "removed": 0,
+      "entries": 66230,
+      "current_run_identities": 15644
+    }
+  }
+}

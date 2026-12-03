@@ -1,0 +1,14 @@
+{
+  "client_variant": "retail-season2",
+  "target_language": "en",
+  "resource_version": "1.2.6.16",
+  "file": "cooked_asset_entries.json.gz",
+  "entries": 66230,
+  "compressed_sha256": "1ca9f9ddc2d6dae922870fac2a05b23acaa27b404f078131e7ebf8589300251f",
+  "uncompressed_sha256": "090d37da7148b17f10cf650d6d45e7699f12f4bccc2b6b9cdea05fdeaa650bc6",
+  "compressed_bytes": 7324334,
+  "uncompressed_bytes": 30714166,
+  "routing": "direct_cooked_exact_target",
+  "gameplay_verified": false,
+  "complete_game_coverage": false
+}
